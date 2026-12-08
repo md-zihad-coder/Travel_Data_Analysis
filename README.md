@@ -1,16 +1,16 @@
 # Travel Data Analysis & Cost Insights
 
-In this project, I used **Python**, **NumPy**, and **Pandas** to clean and explore a real-world travel dataset. The goal was to break down trip expenses, understand traveler demographics, and see which destinations are the most popular—or the most expensive.
+In this project, I used **Python**, **NumPy** and **Pandas** to clean and explore a real-world travel dataset. The goal was to break down trip expenses, understand traveler demographics and see which destinations are the most popular—or the most expensive.
 
 ---
 
 ## Why I Built This
-Raw travel records often come with messy formatting, missing numbers, and unorganized text. I wanted to walk through a practical data cleaning workflow and pull out clear, useful numbers that show how much people actually spend on accommodation and transportation across different trips.
+Raw travel records often come with messy formatting, missing numbers and unorganized text. I wanted to walk through a practical data cleaning workflow and pull out clear, useful numbers that show how much people actually spend on accommodation and transportation across different trips.
 
 ---
 
 ## What's Inside This Repository
-* `Travel Data Analysis & Cost Insights.ipynb` — The main Jupyter Notebook containing all my data cleaning steps, calculations, and outputs.
+* `Travel Data Analysis & Cost Insights.ipynb` — The main Jupyter Notebook containing all my data cleaning steps, calculations and outputs.
 * `Travel details dataset.csv` — The raw dataset used for the analysis.
 * `README.md` — Project overview and setup instructions.
 
@@ -18,8 +18,8 @@ Raw travel records often come with messy formatting, missing numbers, and unorga
 
 ## Tools Used
 * **Python 3**
-* **Pandas** — For loading the CSV, cleaning text formats, handling missing values, and grouping destination data.
-* **NumPy** — For fast array math and calculating averages, totals, min/max values, and standard deviation.
+* **Pandas** — For loading the CSV, cleaning text formats, handling missing values and grouping destination data.
+* **NumPy** — For fast array math and calculating averages, totals, min/max values and standard deviation.
 * **JupyterLab** — For writing and testing the code interactively.
 
 ---
